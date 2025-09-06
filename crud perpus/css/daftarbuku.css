@@ -1,0 +1,16 @@
+.pinjam{
+    background-color:#ccc;
+    padding: 7px 15px;
+    border-radius: 50px;
+    margin-top: 12px;
+    margin-left: 12px;
+    width: 100px;
+    text-align: center;
+    color: black;
+}
+
+.tambah{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}

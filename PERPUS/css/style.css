@@ -1,0 +1,181 @@
+*, html, body {
+    margin: 5;
+    box-sizing:border-box;
+    /* fungsi dari border box untuk menyamakan tinggi dan lebar sesuai konten tanpa atau dengan menghitung lebar dan tingi padding dan border dalam konten tsb */
+    font-family: Cambria ; 
+    scroll-behavior: smooth;
+    align-items: center;
+}
+
+
+header {
+    margin: 5px;
+    background-color: #5cace0;
+    display: flex;
+    flex-wrap: wrap;
+    /* fungsi flex agar text atau content horizontal */
+    justify-content: center;
+    align-items:center;
+    padding: 2px ;
+    border: 2px solid #182c91;
+    background-color: rgb(99, 180, 194);
+    border-radius: 30px;
+    height: 60px;
+}
+
+
+nav ul{
+    display: flex;
+    justify-content: space-between ;
+    font-size: 10px;
+    
+    
+}
+
+.logo {
+    margin-right: auto;
+    font-size: 20px;
+    transition: all .5s ease 0s;
+    cursor:pointer;
+    padding: 0px 10px;
+    }
+
+.logo:hover{
+    color: rgb(99, 180, 194);
+}
+
+
+
+.ul1 {
+    list-style-type: none;
+    text-align: center;
+    padding: 2px;
+    text-decoration: none;
+
+}
+.ul1:hover{
+    border: #ffff;
+    border-radius: 10%;
+}
+
+.lione {
+    padding: 2px 90px;
+    cursor: pointer;
+}
+
+
+.lione a:hover{
+    color: #5cace0(97, 80, 3);
+
+}
+
+.button{
+    border-radius: 10px;
+}
+
+.input {
+    font-size: smaller;
+    background-color: #f1f5e5;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.submit {
+    font-size: small;
+    background-color: #f1f5e5;
+    border-radius: 10px;
+    margin-left: 150px ;
+    cursor: pointer;
+}
+
+
+.div1 {
+    margin: 0;
+    padding: 70px;
+}
+
+.intro {
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    /* gap = celah atau jarak yang kosong */
+}
+
+.title {
+    font-size: 30px;
+    font-weight: lighter;
+}
+
+.foto1 {
+    width: 40%;
+    height: auto;
+    padding: 10px;
+}
+
+.parallax {
+   background-image: url('small.jpg');
+   background-attachment:fixed;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+   height: 30vh;
+   width: 20hv;
+   /* vh = vertical height */
+}
+
+.home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background:  rgb(99, 180, 194);
+    color: #111213;
+    padding: 10px;
+    background-size: cover;
+
+}
+
+.card {
+    margin: 10px;
+    /* flex warp berfungsi untuk responsive apabila sudah melebihi atau diperkecil konten akan menyesuaikan kebagian bawah dan tidak kesamping lalu menghilang */
+    flex-wrap: wrap;
+    display: flex;
+    padding: 20px;
+    justify-content: center;
+    gap:10px;
+}
+
+.card1 {
+    padding: 20px;
+    margin: 10px;
+    background-color: #5cace0;
+    text-align: center;
+    width: 170px;
+    height: auto;
+    box-shadow: 2px 5px 2px 1px rgb(99, 180, 194);
+}
+
+.icon {
+    width: 50%;
+    height: 50%;
+    
+}
+
+table{
+    border-collapse: collapse;
+    width: auto;
+    background-size: cover;
+    table-layout: fixed;
+    font-family: 'Courier New', Courier, monospace;
+}
+th{
+    background-color: #5cace0;
+
+}
+
+table, th, td{
+    border: 1px solid;    
+    padding: 8px 95px;
+    align-items: center;
+    border-collapse: collapse;
+}

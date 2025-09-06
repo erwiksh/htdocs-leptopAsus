@@ -1,0 +1,63 @@
+.container-profile{
+    margin: 20px;
+}
+
+.box{
+    max-width: 350px;
+    padding: 10px;
+    border: 3px solid blueviolet;
+    margin: 10px auto;
+}
+
+.box img{
+    max-width: 300px;
+    height: 300px;
+    display: block;
+    object-fit: cover;
+    padding: 6px;
+
+}
+
+.box .heading,
+.box .text{
+ width: 100%;
+ min-width: 300px;
+
+}
+
+h2, h4{
+    text-transform: uppercase;
+}
+
+p{
+    margin: 10px 0;
+}
+
+@media (min-width: 700px) {
+    .container-profile{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+    .box{
+        max-width: 700px;
+    }
+    .box img{
+        float: left;
+        margin-top: 20px; /* Atur jarak gambar ke bawah sesuai keinginan Anda */
+        margin-bottom: 20px; /* Atur jarak gambar ke bawah sesuai keinginan Anda */
+    }
+    .box .heading
+    {
+        float: right;
+        width: 50%;
+        margin-top: 22px;   
+    }
+    .box .text{
+        float: right;
+        width: 50%;
+        margin-bottom: 10px;
+
+    }
+}
